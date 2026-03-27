@@ -1,0 +1,4 @@
+[project]
+name = "hcsrecanns-extensions-manager-ui"
+type = "rust"
+container_name = "hcsrecanns-extensions-manager-ui"

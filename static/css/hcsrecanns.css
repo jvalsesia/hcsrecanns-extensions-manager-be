@@ -1,0 +1,367 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 10px;
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 30px;
+    font-size: 2.5em;
+}
+
+h2 {
+    color: #34495e;
+    margin-bottom: 15px;
+    font-size: 1.5em;
+}
+
+.error {
+    background-color: #e74c3c;
+    color: white;
+    padding: 12px;
+    border-radius: 0px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.loading {
+    text-align: center;
+    font-size: 1.2em;
+    color: #3498db;
+    padding: 20px;
+    font-weight: bold;
+}
+
+.add-form {
+    background: white;
+    padding: 25px;
+    border-radius: 0px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.form-group label {
+    font-weight: bold;
+    min-width: 60px;
+    color: #2c3e50;
+}
+
+.form-group input {
+    flex: 1;
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 0px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #3498db;
+}
+
+.table-container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 0px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    padding: 10px;
+}
+
+th,
+td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #34495e;
+    color: white;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+tr:hover {
+    background-color: #f8f9fa;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+td input {
+    width: 100%;
+    padding: 8px;
+    border: 2px solid #ddd;
+    border-radius: 0px;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+
+td input:focus {
+    outline: none;
+    border-color: #3498db;
+}
+
+.actions {
+    text-align: center;
+    white-space: nowrap;
+}
+
+button {
+    padding: 8px 16px;
+    margin: 0 2px;
+    border: none;
+    border-radius: 0px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: all 0.3s;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+.add-form button {
+    background-color: #27ae60;
+    color: white;
+    padding: 12px 24px;
+    margin-top: 10px;
+}
+
+.add-form button:hover:not(:disabled) {
+    background-color: #219a52;
+}
+
+
+
+.actions button {
+    background-color: #3498db;
+    color: white;
+    min-width: 70px;
+    margin: 0 5px;
+}
+
+.actions button:hover:not(:disabled) {
+    background-color: #2980b9;
+}
+
+.delete-btn {
+    background-color: #e74c3c !important;
+    color: white;
+}
+
+.delete-btn:hover:not(:disabled) {
+    background-color: #c0392b !important;
+}
+
+.cancel-btn {
+    background-color: #2980b9 !important;
+    color: white;
+}
+
+.cancel-btn:hover:not(:disabled) {
+    background-color: #2980b9 !important;
+}
+
+.save-btn {
+    background-color: #27ae60 !important;
+    color: white;
+}
+
+.save-btn:hover:not(:disabled) {
+    background-color: #219a52 !important;
+}
+
+
+.actions button:first-child {
+    background-color: #f39c12;
+}
+
+.actions button:first-child:hover:not(:disabled) {
+    background-color: #d68910;
+}
+
+/* Save button styling */
+.actions button[onclick*="update"] {
+    background-color: #27ae60 !important;
+}
+
+.actions button[onclick*="update"]:hover:not(:disabled) {
+    background-color: #219a52 !important;
+}
+
+/* Cancel button styling */
+.actions button[onclick*="cancel"] {
+    background-color: #95a5a6 !important;
+}
+
+.actions button[onclick*="cancel"]:hover:not(:disabled) {
+    background-color: #7f8c8d !important;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .container {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 2em;
+    }
+
+    .form-group {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .form-group label {
+        min-width: auto;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    th,
+    td {
+        padding: 10px 5px;
+    }
+
+    button {
+        padding: 6px 12px;
+        font-size: 12px;
+    }
+}
+
+/* Backdrop overlay covering whole screen */
+.modal-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    /* semi-transparent black */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    /* on top of other content */
+}
+
+/* Modal box */
+.modal {
+    background-color: #fff;
+    padding: 20px 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    max-width: 400px;
+    width: 90%;
+    text-align: center;
+}
+
+/* Headline styling */
+.modal h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 1.5em;
+}
+
+/* Buttons styling */
+.modal button {
+    margin: 10px;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1em;
+}
+
+/* Confirm button style (e.g., red) */
+.modal button:nth-child(1) {
+    background-color: #d9534f;
+    /* Bootstrap danger color */
+    color: #fff;
+}
+
+/* Cancel button style (e.g., gray) */
+.modal button:nth-child(2) {
+    background-color: #6c757d;
+    /* Bootstrap secondary color */
+    color: #fff;
+}
+
+/* Optional hover effects */
+.modal button:hover {
+    opacity: 0.9;
+}
+
+
+/* Loading animation */
+.loading::after {
+    content: "...";
+    animation: loading 1.5s infinite;
+}
+
+@keyframes loading {
+    0% {
+        content: "...";
+    }
+
+    33% {
+        content: ".";
+    }
+
+    66% {
+        content: "..";
+    }
+
+    100% {
+        content: "...";
+    }
+}

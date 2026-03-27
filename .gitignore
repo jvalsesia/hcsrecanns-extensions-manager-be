@@ -1,0 +1,11 @@
+/dist
+/target
+.idea
+.vscode
+bin
+build/hcsrecanns-extensions-manager-ui/app
+build/hcsrecanns-extensions-manager-ui/hcsrecanns-extensions-manager-ui
+vendor
+.cargo
+.DS_Store
+*.tgz

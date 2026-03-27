@@ -1,0 +1,22 @@
+
+.primary-view {
+    display: flex;
+    flex-direction: row;
+}
+
+.primary-view .code-editor {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.primary-view .controls {
+    flex: 1;
+    margin-right: 10px;
+    margin-left: 20px;
+}
+
+.primary-view .functions {
+    flex: 2;
+    margin-left: 10px;
+}

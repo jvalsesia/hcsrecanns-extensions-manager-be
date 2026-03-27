@@ -1,0 +1,32 @@
+[package]
+name = "hcsrecanns-extensions-manager-ui"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+common = { git = "https://bitbucket.forge.avaya.com/scm/brix/common_rust_web.git", features = ["i18n"] }
+common_rust_web = { git = "https://bitbucket.forge.avaya.com/scm/brix/common_rust_web.git", features = [] }
+template_ui = { git = "https://bitbucket.forge.avaya.com/scm/brix/common_rust_web.git" }
+api = { git = "https://bitbucket.forge.avaya.com/scm/brix/common.git", default-features = false, features = [
+    "common",
+    "admin",
+] }
+
+reqwest = { version = "0.11.22", features = ["multipart", "json"] }
+serde = { version = "1.0.219", features = ["derive"] }
+wasm-bindgen-futures = "0.4.45"
+web-sys = "0.3.70"
+yew = { version = "0.21.0", features = ["csr"] }
+wasm-bindgen = "0.2.93"
+js-sys = "0.3.70"
+log = "0.4.22"
+yew-hooks = "0.3.2"
+yew-router = "0.18"
+bounce = "0.9"
+gloo = "0.11.0"
+yewdux = "0.11.0"
+
+[features]
+default = []
+no_auth = []

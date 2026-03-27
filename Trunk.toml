@@ -1,0 +1,7 @@
+[serve]
+# The addresses to serve on LAN.
+#addresses = ["127.0.0.1"]
+# The addresses to serve on WAN.
+addresses = ["0.0.0.0"]
+# The port to serve on.
+port = 8090

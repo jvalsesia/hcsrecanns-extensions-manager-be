@@ -1,0 +1,12 @@
+name: hcsrecanns-extensions-manager-ui
+  image: 683785103570.dkr.ecr.eu-central-1.amazonaws.com/avaya/okteto-rust:1.69
+  command: bash
+  sync:
+  - .:/usr/src/app
+  autocreate: true
+  imagePullPolicy: IfNotPresent
+  persistentVolume:
+    enabled: false
+  forward:
+  - 8080:8080
+  
